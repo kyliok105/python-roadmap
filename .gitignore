@@ -7,3 +7,4 @@ contacts.json
 expenses.json
 students.json
 tasks.json
+.pytest_cache/
