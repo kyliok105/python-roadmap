@@ -8,3 +8,5 @@ expenses.json
 students.json
 tasks.json
 .pytest_cache/
+demo_folder/
+empty_folder/
