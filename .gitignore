@@ -10,3 +10,4 @@ tasks.json
 .pytest_cache/
 demo_folder/
 empty_folder/
+task_manager/tasks.json
